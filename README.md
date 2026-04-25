@@ -77,7 +77,7 @@ O projeto contém 12 queries que cobrem todos os requisitos solicitados:
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/ecommerce-db.git
+git clone https://github.com/PedroMPaula/desafio-DIO-BDLogico.git
 ```
 
 2. Acesse o MySQL:
@@ -102,16 +102,6 @@ mysql -u root -p < ecommerce_project.sql
 - MySQL 8.0+
 - SQL (DDL + DML + DQL)
 
----
-
-## 📁 Estrutura do Repositório
-
-```
-ecommerce-db/
-│
-├── ecommerce_project.sql   # Script completo (DDL + INSERT + Queries)
-└── README.md               # Documentação do projeto
-```
 
 ---
 
